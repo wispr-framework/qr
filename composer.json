@@ -1,0 +1,8 @@
+{
+    "name": "wispr/qr",
+    "description": "Pure-PHP QR Code encoder and a modern SVG renderer: rounded modules, centre logo, quiet zone.",
+    "type": "library",
+    "license": "MIT",
+    "require": { "php": "^8.6" },
+    "autoload": { "psr-4": { "Wispr\\Qr\\": "src/" } }
+}

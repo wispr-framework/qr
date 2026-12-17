@@ -1,0 +1,4 @@
+Encoder classes in this directory are adapted from KrivArt/Qr-Code
+(c) 2019 Noah Too, MIT License — https://github.com/Kriv-Art/Qr-Code
+
+The bug in Reed-Solomon block slicing (array_slice length) was fixed here.
